@@ -4,11 +4,13 @@
 * Основной экран (3 х 5)
 * 10 линий (без изменений)
 * FS bonus (5 вариантов для разного количества выпавших скаттеров):
+
 1. 1 скаттер - 'fsBonus1', multiplier = 1, fsCount = 5.
 2. 2 скаттер - 'fsBonus2', multiplier = 2, fsCount = 8.
-1. 3 скаттер - 'fsBonus3', multiplier = 3, fsCount = 11.
-1. 4 скаттер - 'fsBonus4', multiplier = 4, fsCount = 14.
-1. 5 скаттер - 'fsBonus5', multiplier = 5, fsCount = 17.
+3. 3 скаттер - 'fsBonus3', multiplier = 3, fsCount = 11.
+4. 4 скаттер - 'fsBonus4', multiplier = 4, fsCount = 14.
+5. 5 скаттер - 'fsBonus5', multiplier = 5, fsCount = 17.
+
 * Восстановление сессии на фри-спинах.
 * Восстановление сессии на основном экране, если не пришел "Ready", присылать последнюю крутку.
 
